@@ -1,8 +1,8 @@
 # Guacamole
 ## Ingredients
-* Avocade
+* Avocado
 * Lemon
 * Lime
 * Salt
 ## Instructions
-Eat it 
+An ill-considered change. lol
