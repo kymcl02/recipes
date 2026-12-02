@@ -5,4 +5,4 @@
 * Lime
 * Salt
 ## Instructions
-An ill-considered change. lol
+* Do all instructions.
